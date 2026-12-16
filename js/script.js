@@ -13,7 +13,7 @@ const PROJETOS = [
     link: "https://github.com/Gernson/Formulario-de-inscri-o"
   },
   {
-    titulo: "Calculadora de IMC",
+    titulo: "Operaçao mingau",
     imagem: "img/projeto2.jpg",
     link: "https://github.com/MoroniMedrado/opera-o-mingau.git"
   },

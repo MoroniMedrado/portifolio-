@@ -23,9 +23,9 @@ const PROJETOS = [
     link: "https://github.com/MoroniMedrado/Vitrine-de-jogos.git"
   },
   {
-    titulo: "lista de tarefas",
+    titulo: "cafeteria grao e cia",
     imagem: "img/projeto4.jpg",
-    link: "https://github.com/SEU-USUARIO/lista-de-tarefas"
+    link: "https://github.com/MoroniMedrado/cafeteria-grao-e-cia.git"
   }
 ];
 function preencherPerfil() {

@@ -28,3 +28,40 @@ const PROJETOS = [
     link: "https://github.com/SEU-USUARIO/lista-de-tarefas"
   }
 ];
+function preencherPerfil() {
+  const foto = document.getElementById("foto");
+  if (foto) foto.src = PERFIL.foto;
+
+  const nome = document.getElementById("nome");
+  if (nome) nome.textContent = PERFIL.nome;
+
+  const nomeRodape = document.getElementById("nome-rodape");
+  if (nomeRodape) nomeRodape.textContent = PERFIL.nome;
+
+  const github = document.getElementById("link-github");
+  if (github) github.href = PERFIL.github;
+
+  const linkedin = document.getElementById("link-linkedin");
+  if (linkedin) linkedin.href = PERFIL.linkedin;
+
+  const certificados = document.getElementById("btn-certificados");
+  if (certificados) certificados.href = PERFIL.certificados;
+}
+
+function criarCardsDeProjetos() {
+  const lista = document.getElementById("lista-projetos");
+  if (!lista) return;
+
+  PROJETOS.forEach((projeto) => {
+    const card = document.createElement("article");
+    card.className = "card";
+    card.innerHTML = `
+      <img class="card__img" src="${projeto.imagem}" alt="Imagem do projeto ${projeto.titulo}">
+      <a class="card__link" href="${projeto.link}" target="_blank" rel="noopener">Acessar projeto ➜</a>
+    `;
+    lista.appendChild(card);
+  });
+}
+
+preencherPerfil();
+criarCardsDeProjetos();

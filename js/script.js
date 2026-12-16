@@ -18,9 +18,9 @@ const PROJETOS = [
     link: "https://github.com/MoroniMedrado/opera-o-mingau.git"
   },
   {
-    titulo: "Conversor de Temperatura",
+    titulo: "Vitrine de jogos",
     imagem: "img/projeto3.jpg",
-    link: "https://github.com/SEU-USUARIO/conversor-temperatura"
+    link: "https://github.com/MoroniMedrado/Vitrine-de-jogos.git"
   },
   {
     titulo: "lista de tarefas",
